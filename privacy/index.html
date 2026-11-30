@@ -16,15 +16,18 @@
   table { border-collapse: collapse; width: 100%; font-size: 15px; background: #fff; }
   th, td { border: 1px solid #d0d5dd; padding: 8px; text-align: left; vertical-align: top; }
   th { background: #eef2f8; }
+  nav.foot { margin-top: 40px; font-size: 15px; color: #475467; }
+  nav.foot a { margin-right: 14px; }
 </style>
 </head>
 <body>
 <main>
 <h1>Skeasy Privacy Policy</h1>
-<p>Last updated: 24 November 2026</p>
+<p>Last updated: 30 November 2026</p>
 <p>Skeasy (&quot;the app&quot;) routes skiers on the slopes and helps friends find each other. It is made by
 Ran Abrahami, an individual developer based in Israel, who is responsible for your data (the
-&quot;controller&quot;). Contact: <a href="mailto:ranabrahami@gmail.com">ranabrahami@gmail.com</a></p>
+&quot;controller&quot;). Contact: <a href="mailto:ranabrahami@gmail.com">ranabrahami@gmail.com</a>. The <a href="https://ranabrahami.github.io/terms/">Terms of use</a>
+go with this policy.</p>
 <h2>The short version</h2>
 <ul>
 <li>Skeasy has <strong>no accounts, no ads, no analytics and no tracking</strong>. We don&#39;t sell or rent any data.</li>
@@ -87,8 +90,8 @@ Without it, the map and routes still work but the app can&#39;t show where you a
 <p>When you tap <strong>Share live</strong>, or start or join a <strong>group map</strong>:</p>
 <ul>
 <li>Your precise position, with its height above sea level (so your friends can see whether you
-are above or below them on the mountain), is sent through a real-time channel run by our provider <strong>Supabase</strong>
-(servers in the EU, Ireland) to the friends who have the link you sent. On a group map it also
+are above or below them on the mountain), is sent through a real-time channel run by our
+provider <strong>Supabase</strong> (servers in the EU, Ireland) to the friends who have the link you sent. On a group map it also
 carries the name you typed and the lifts and runs you marked &quot;Closed today&quot;, so your friends&#39;
 routes can avoid them. Updates go out about every 25 metres of movement or every 30 seconds.</li>
 <li>The channel name is a random code that only travels inside the message you send. Anyone you
@@ -174,11 +177,6 @@ Android: Settings &gt; Apps &gt; Skeasy &gt; Permissions).</li>
 <td>To draw the map</td>
 </tr>
 <tr>
-<td><strong>Liftie</strong> (liftie.info, lift status)</td>
-<td>Your IP address and which resort&#39;s lift status is asked for</td>
-<td>To show which lifts are open</td>
-</tr>
-<tr>
 <td><strong>Supabase</strong> (EU)</td>
 <td>Your IP address when reading skier reports or sharing live</td>
 <td>To show skier reports and run live sharing</td>
@@ -194,8 +192,9 @@ security and operations, under their own policies:
 <a href="https://www.mapbox.com/legal/privacy">Mapbox</a> (Mapbox says it deletes IP addresses within 30 days),
 <a href="https://supabase.com/privacy">Supabase</a>,
 <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.
-Liftie is a free community project with no published privacy policy; it receives only your IP
-address and the name of the resort.</p>
+Test versions of the app (TestFlight, not the App Store version) may also ask Liftie
+(liftie.info, a free community project with no published privacy policy) for a resort&#39;s lift
+status; Liftie then receives your IP address and the name of the resort, nothing else.</p>
 <p><strong>Mapbox telemetry.</strong> By default the Mapbox map sends Mapbox &quot;de-identified location and usage
 data&quot;, which Mapbox says it promptly anonymizes and aggregates to improve its maps, does not use
 for advertising, and does not link to your IP address (<a href="https://www.mapbox.com/telemetry">mapbox.com/telemetry</a>).
@@ -262,8 +261,11 @@ everything kept on the phone.</p>
 </tr>
 </tbody></table></div>
 <h2>8. Where data is processed</h2>
-<p>Supabase processes data in the EU (Ireland). Mapbox is a US company; its privacy policy describes
-the safeguards it uses for international transfers. Liftie&#39;s server location is not published.
+<p>Supabase processes data in the EU (Ireland). Mapbox is a US company; it receives map requests,
+and telemetry unless you turn it off, under its data processing terms, which set out the
+safeguards it uses for transfers out of the EU (such as the EU Standard Contractual Clauses).
+GitHub (our web pages) is also a US company. Our providers protect data in transit with
+encryption (HTTPS / TLS).
 When voice control can&#39;t work on the phone alone, Apple or Google turn the sound into text on
 their own servers, which may be outside your country (see their policies in section 3.5).</p>
 <h2>9. Your rights</h2>
@@ -273,6 +275,12 @@ protection authority. Because Skeasy has no accounts, we usually can&#39;t tell 
 almost everything is on your phone (delete the app to erase it), and reports delete themselves
 after 24 hours. To exercise a right, email <a href="mailto:ranabrahami@gmail.com">ranabrahami@gmail.com</a>. If you want a report removed
 sooner, include the resort, the time and the place.</p>
+<p><strong>California and other US states.</strong> We don&#39;t sell or &quot;share&quot; personal information as the
+California Consumer Privacy Act (CCPA/CPRA) and similar state laws define it, and we don&#39;t use it
+for targeted advertising. Precise location is sensitive information under those laws: we use it
+only to give you the features you ask for (section 3). You have the rights those laws give you;
+email us to use them, and we will not treat you differently for doing so.</p>
+<p><strong>Israel.</strong> You can also complain to the Privacy Protection Authority (Israel).</p>
 <h2>10. Children and teenagers</h2>
 <p>If you are 16 or older you can use Skeasy on your own. If you are under 16, you may use Skeasy,
 and in particular live location sharing, group maps and ski classes, only with the agreement of
@@ -280,14 +288,23 @@ a parent or guardian. Organisers of school or club trips are responsible for get
 agreement before asking young skiers to join a group or a class. Skeasy is not designed for
 children under 13 and we do not knowingly collect their data. If you think a child has sent us
 data without a parent&#39;s agreement, contact us and we will delete it.</p>
-<h2>11. Safety</h2>
+<h2>11. Safety and emergencies</h2>
 <p>Skeasy is a guide, not a safety device. Routes come from open map data, skier reports and status
 sources that can be wrong or out of date. Always follow the resort&#39;s signs, closures and ski patrol.</p>
-<h2>12. Changes</h2>
+<p>Live sharing is <strong>not an emergency service</strong>. Because we don&#39;t store positions (section 3.1), we
+<strong>cannot</strong> tell a rescue team, the ski patrol or anyone else where you are or were. In an
+emergency, call the resort&#39;s rescue number, 112 in Europe or 911 in the US.</p>
+<h2>12. Our web pages</h2>
+<p>ranabrahami.github.io (this policy, support, terms, map data and the &quot;meet&quot; link page) is hosted
+by GitHub Pages. The pages set no cookies, use no analytics and load nothing from other sites.
+GitHub receives your IP address and browser details to deliver the pages, under
+<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub&#39;s privacy statement</a>.</p>
+<h2>13. Changes</h2>
 <p>If we change this policy we will update the date above and, for important changes, tell you in
-the app.</p>
-<h2>13. Contact</h2>
+the app. The current version is always at <a href="https://ranabrahami.github.io/privacy/">https://ranabrahami.github.io/privacy/</a>.</p>
+<h2>14. Contact</h2>
 <p>Ran Abrahami, Israel · <a href="mailto:ranabrahami@gmail.com">ranabrahami@gmail.com</a></p>
+<nav class="foot"><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="/credits/">Map data</a><a href="/support/">Support</a></nav>
 </main>
 </body>
 </html>
