@@ -13,5 +13,6 @@ Small public pages for the Skeasy ski app.
   derived from OpenStreetMap and offered under the ODbL. Source text: the project's `launch/credits.md`.
   Rebuild the zip from `app/assets/europe`, `app/assets/us` and the two graphs in `app/src/data` when
   a store version ships new maps.
-- `/get/` is where "No Skeasy yet? Get it" on `/meet/` leads. While the app is only on TestFlight it
-  explains how to get an invite; at launch, put the App Store (and Google Play) buttons there.
+- `/get/` is where "No Skeasy yet? Get it" on `/meet/` leads. It links to the App Store
+  (https://apps.apple.com/app/id6832445414, live since 1 December 2026, outside the EU). Add Google
+  Play there when the Android app ships, and drop the EU line once Skeasy is sold in the EU.
