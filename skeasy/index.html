@@ -4,40 +4,52 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
+<meta name="apple-itunes-app" content="app-id=6832445414">
 <title>Skeasy: Ski Routes</title>
 <meta name="description" content="Skeasy plans your whole ski day at your level and guides you on the slopes, with your friends on the map.">
 <style>
-  body { margin: 0; font: 17px/1.5 -apple-system, system-ui, sans-serif; background: #f3f6fb; color: #101828; }
-  main { max-width: 26rem; margin: 0 auto; padding: 28px 16px 40px; text-align: center; }
-  h1 { font-size: 30px; line-height: 1.15; margin: 0 0 10px; }
-  p { margin: 0 0 16px; color: #475467; }
-  ul { text-align: left; padding: 0; margin: 0 0 20px; list-style: none; }
-  li { background: #fff; border: 1px solid #e4e7ec; border-radius: 14px; padding: 12px 14px; margin: 0 0 8px; }
+  body { margin: 0; font: 17px/1.45 -apple-system, system-ui, sans-serif; background: #f3f6fb; color: #101828; }
+  main { max-width: 26rem; margin: 0 auto; padding: 18px 16px 36px; text-align: center; }
+  .app { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 0 12px; }
+  .app img { width: 48px; height: 48px; border-radius: 11px; }
+  .app span { font-weight: 700; font-size: 19px; }
+  h1 { font-size: 28px; line-height: 1.15; margin: 0 0 6px; }
+  p { margin: 0 0 14px; color: #475467; }
   a { color: #5b3df5; }
-  a.btn { display: block; padding: 17px; border-radius: 18px; font-weight: 700; text-decoration: none; background: #5b3df5; color: #fff; margin: 0 0 8px; font-size: 18px; }
-  .shots { display: flex; gap: 10px; justify-content: center; margin: 8px 0 22px; }
-  .shots img { width: 46%; height: auto; border-radius: 16px; box-shadow: 0 6px 20px rgba(16,24,40,.12); }
-  .small { font-size: 14px; }
-  nav { margin-top: 28px; font-size: 14px; }
+  a.btn { display: block; padding: 17px; border-radius: 18px; font-weight: 700; text-decoration: none; background: #5b3df5; color: #fff; margin: 0 0 6px; font-size: 18px; }
+  .small { font-size: 13px; color: #667085; }
+  .shot { width: 62%; height: auto; border-radius: 18px; box-shadow: 0 6px 20px rgba(16,24,40,.12); margin: 10px 0 18px; }
+  ul { text-align: left; padding: 0; margin: 0 0 18px; list-style: none; }
+  li { background: #fff; border: 1px solid #e4e7ec; border-radius: 14px; padding: 12px 14px; margin: 0 0 8px; }
+  nav { margin-top: 24px; font-size: 14px; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Your whole ski day. Planned.</h1>
-  <p>Skeasy routes you on the slopes from where you stand, at your own level.</p>
-  <a class="btn" href="https://apps.apple.com/app/id6832445414">Download free on the App Store</a>
-  <p class="small">For iPhone.</p>
-  <div class="shots">
-    <img src="plan-my-day.jpg" alt="Plan my day in Skeasy" width="440" height="956">
-    <img src="turn-card.jpg" alt="Turn-by-turn card while skiing in Skeasy" width="440" height="956">
-  </div>
+  <div class="app"><img src="icon.png" alt="" width="48" height="48"><span>Skeasy</span></div>
+  <h1>Your whole ski day, planned in one tap.</h1>
+  <p>Runs, lifts and lunch at your level, with turn-by-turn directions on the slopes.</p>
+  <a class="btn store" href="https://apps.apple.com/app/id6832445414">Download free on the App Store</a>
+  <p class="small">Free for iPhone. Nothing happens when you tap? Tap ··· at the top and open the page in your browser.</p>
+  <img class="shot" src="plan-my-day.jpg" alt="Plan my day in Skeasy" width="440" height="956">
   <ul>
-    <li><strong>Plan my day.</strong> Pick your runs and hours, and get a full day of runs and lifts, with lunch.</li>
+    <li><strong>Plan my day.</strong> Pick your level and hours, and get a full day of runs and lifts, with lunch.</li>
     <li><strong>Find your friends.</strong> Share a group map and get a route to anyone in it.</li>
     <li><strong>Turn by turn.</strong> Spoken directions for each run and lift, in English or Hebrew.</li>
   </ul>
-  <a class="btn" href="https://apps.apple.com/app/id6832445414">Get Skeasy</a>
+  <a class="btn store" href="https://apps.apple.com/app/id6832445414">Get Skeasy free</a>
   <nav><a href="/privacy/">Privacy policy</a> · <a href="/terms/">Terms of use</a> · <a href="/credits/">Map data</a> · <a href="/support/">Support</a></nav>
 </main>
+<script>
+  // Apple campaign link: each ad links here with ?ct=<name>; the name is passed to the App Store
+  // so App Store Connect counts downloads per ad. No cookies or storage. PT = Apple provider token.
+  (function () {
+    var PT = '';
+    var ct = (new URLSearchParams(location.search).get('ct') || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 30);
+    if (!PT || !ct) return;
+    var url = 'https://apps.apple.com/app/apple-store/id6832445414?pt=' + PT + '&ct=' + ct + '&mt=8';
+    document.querySelectorAll('a.store').forEach(function (a) { a.href = url; });
+  })();
+</script>
 </body>
 </html>
