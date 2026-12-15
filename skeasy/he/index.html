@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-itunes-app" content="app-id=6832445414">
+<title>Skeasy: מסלולי סקי</title>
+<meta name="description" content="Skeasy מתכננת את כל יום הסקי שלכם במסלולים בצבעים שבחרתם ומנווטת אתכם על המסלולים, עם החברים על המפה.">
+<style>
+  body { margin: 0; font: 17px/1.45 -apple-system, system-ui, sans-serif; background: #f3f6fb; color: #101828; }
+  main { max-width: 26rem; margin: 0 auto; padding: 18px 16px 36px; text-align: center; }
+  .app { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 0 12px; }
+  .app img { width: 48px; height: 48px; border-radius: 11px; }
+  .app span { font-weight: 700; font-size: 19px; }
+  h1 { font-size: 28px; line-height: 1.15; margin: 0 0 6px; }
+  p { margin: 0 0 14px; color: #475467; }
+  a { color: #5b3df5; }
+  a.btn { display: block; padding: 17px; border-radius: 18px; font-weight: 700; text-decoration: none; background: #5b3df5; color: #fff; margin: 0 0 6px; font-size: 18px; }
+  .small { font-size: 13px; color: #667085; }
+  .shot { width: 62%; height: auto; border-radius: 18px; box-shadow: 0 6px 20px rgba(16,24,40,.12); margin: 10px 0 18px; }
+  ul { text-align: right; padding: 0; margin: 0 0 18px; list-style: none; }
+  li { background: #fff; border: 1px solid #e4e7ec; border-radius: 14px; padding: 12px 14px; margin: 0 0 8px; }
+  nav { margin-top: 24px; font-size: 14px; }
+  .lang { display: block; margin: 0 0 10px; font-size: 14px; text-align: left; }
+</style>
+</head>
+<body>
+<main>
+  <a class="lang" href="../" lang="en" dir="ltr">English</a>
+  <div class="app"><img src="../icon.png" alt="" width="48" height="48"><span>Skeasy</span></div>
+  <h1>כל יום הסקי שלכם, מתוכנן בלחיצה אחת.</h1>
+  <p>מסלולים בצבעים שבחרתם, רכבלים וארוחת צהריים, עם ניווט קולי בעברית על המסלולים.</p>
+  <a class="btn store" href="https://apps.apple.com/app/id6832445414">הורדה חינם ב־<bdi>App Store</bdi></a>
+  <p class="small">חינם לאייפון. לא קורה כלום כשלוחצים? הקישו על ··· למעלה ופתחו את הדף בדפדפן.</p>
+  <img class="shot" src="../plan-my-day.jpg" alt="תכנון יום הסקי ב־Skeasy" width="440" height="956">
+  <ul>
+    <li><strong>תכנון היום.</strong> בוחרים צבעי מסלולים ושעות, ומקבלים יום שלם של מסלולים ורכבלים, כולל ארוחת צהריים.</li>
+    <li><strong>מוצאים את החברים.</strong> משתפים מפה קבוצתית ומקבלים מסלול אל כל אחד מהחבורה.</li>
+    <li><strong>ניווט קולי.</strong> הנחיות קוליות לכל מסלול ורכבל, בעברית או באנגלית.</li>
+  </ul>
+  <a class="btn store" href="https://apps.apple.com/app/id6832445414">להוריד את <bdi>Skeasy</bdi> בחינם</a>
+  <nav><a href="/privacy/">מדיניות פרטיות (באנגלית)</a> · <a href="/terms/">תנאי שימוש (באנגלית)</a> · <a href="/credits/">נתוני מפה</a> · <a href="/support/">תמיכה</a></nav>
+</main>
+<script>
+  // Apple campaign link: each ad links here with ?ct=<name>; the name is passed to the App Store
+  // so App Store Connect counts downloads per ad. No cookies or storage. PT = Apple provider token.
+  (function () {
+    var PT = '';
+    var ct = (new URLSearchParams(location.search).get('ct') || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 30);
+    if (!PT || !ct) return;
+    var url = 'https://apps.apple.com/app/apple-store/id6832445414?pt=' + PT + '&ct=' + ct + '&mt=8';
+    document.querySelectorAll('a.store').forEach(function (a) { a.href = url; });
+  })();
+</script>
+</body>
+</html>
